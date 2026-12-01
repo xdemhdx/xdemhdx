@@ -21,7 +21,8 @@ Contributing to the global security engineering community.
 
 | Repository | Contribution | Links |
 |---|---|---|
-| Microsoft Azure Sentinel | Security Engineering | [PR #15826](https://github.com/Azure/Azure-Sentinel/pull/15826) |
+| Microsoft Azure Sentinel | Snowflake CCF OAuth Connector Fix | [PR #15826](https://github.com/Azure/Azure-Sentinel/pull/15826) |
+| Microsoft Azure Sentinel | IIS Servers - Monitoring & Security Workbook | [PR #15426](https://github.com/Azure/Azure-Sentinel/pull/15426) |
 
 [![Open Source Contributions](https://img.shields.io/badge/View-All%20Contributions-0891b2?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Axdemhdx)
 
@@ -35,4 +36,5 @@ Contributing to the global security engineering community.
 <!-- SNAKE_END -->
 
 <p align="center"><sub>DETECT. ENGINEER. SECURE.</sub></p>
+
 
