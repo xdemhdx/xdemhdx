@@ -15,15 +15,24 @@
 
 <p align="center"><img src="assets/pipeline.svg" alt="Animated security data pipeline" width="900"></p>
 
-## 03 / Open source
+## 03 / Open Source Contributions
 
-- [Azure Sentinel](https://github.com/Azure/Azure-Sentinel) — Microsoft security ecosystem
-- [Microsoft Sentinel Cost Calculator](https://github.com/xdemhdx/microsoft-sentinel-cost-calculator) — ingestion cost estimation
+Contributing to the global security engineering community.
 
-## 04 / Contribution activity
+| Repository | Contribution | Links |
+|---|---|---|
+| Microsoft Azure Sentinel | Security Engineering | [PR #15826](https://github.com/Azure/Azure-Sentinel/pull/15826) |
+
+[![Open Source Contributions](https://img.shields.io/badge/View-All%20Contributions-0891b2?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Axdemhdx)
+
+## 04 / Featured Projects
+
+- [Microsoft Sentinel Cost Calculator](https://github.com/xdemhdx/microsoft-sentinel-cost-calculator) - SIEM ingestion cost estimation.
+## 05 / Contribution activity
 
 <!-- SNAKE_START -->
 <p align="center"><img src="https://raw.githubusercontent.com/xdemhdx/xdemhdx/output/github-snake.svg" alt="Animated contribution graph" width="900"></p>
 <!-- SNAKE_END -->
 
 <p align="center"><sub>DETECT. ENGINEER. SECURE.</sub></p>
+
