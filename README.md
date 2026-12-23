@@ -21,6 +21,7 @@ Contributing to the global security engineering community.
 
 | Repository | Contribution | Links |
 |---|---|---|
+| Microsoft Azure Sentinel | Palo Alto PAN-OS ASIM Network Session Parsers (native syslog via AMA) | [PR #16056](https://github.com/Azure/Azure-Sentinel/pull/16056) |
 | Microsoft Azure Sentinel | Palo Alto PAN-OS - Community Edition Solution (native syslog) | [PR #16048](https://github.com/Azure/Azure-Sentinel/pull/16048) |
 | Microsoft Azure Sentinel | Snowflake CCF OAuth Connector Fix | [PR #15826](https://github.com/Azure/Azure-Sentinel/pull/15826) |
 | Microsoft Azure Sentinel | IIS Servers - Monitoring & Security Workbook | [PR #15426](https://github.com/Azure/Azure-Sentinel/pull/15426) |
